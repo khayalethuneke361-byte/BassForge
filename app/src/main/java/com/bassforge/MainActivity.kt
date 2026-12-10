@@ -269,7 +269,7 @@ class MainActivity : AppCompatActivity(), SessionHub.Listener {
         header.addView(logo, LinearLayout.LayoutParams(dpi(44f), dpi(44f)))
 
         val titles = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        titles.addView(label("BassForge", 0, 22f, true))
+        titles.addView(label("soniQ lab", 0, 22f, true))
         status = label("", 1, 12f).also {
             it.maxLines = 1
             it.ellipsize = TextUtils.TruncateAt.END
@@ -411,12 +411,12 @@ class MainActivity : AppCompatActivity(), SessionHub.Listener {
 
             section(col, "About")
             card(col, 2) { inner ->
-                inner.addView(label("BassForge", 0, 20f, true))
+                inner.addView(label("soniQ lab", 0, 20f, true))
                 inner.addView(label("Designed and built by", 1, 12f), LinearLayout.LayoutParams(WRAP, WRAP).apply { topMargin = dpi(6f) })
                 inner.addView(label("K. W. Neke", 2, 22f, true))
                 inner.addView(
                     label(
-                        "Version 1.1\n\nBassForge shapes the audio of supported music and video players on this device. " +
+                        "Version 1.1\n\nsoniQ lab shapes the audio of supported music and video players on this device. " +
                             "Everything runs locally: no account, no ads, no internet access, and no audio is recorded or uploaded.",
                         1, 12f
                     ),

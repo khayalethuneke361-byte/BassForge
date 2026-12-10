@@ -180,11 +180,11 @@ class IntroOverlayView @JvmOverloads constructor(
             word.textSize = sp(26f)
             word.letterSpacing = lerp(0.55f, 0.28f, easeOutCubic(wt))
             word.color = withAlpha(p.text, wt * (1f - out))
-            canvas.drawText("BASSFORGE", cx, cy + base * 0.5f + dp(58f) + (1f - wt) * dp(10f), word)
+            canvas.drawText("SONIQ LAB", cx, cy + base * 0.5f + dp(58f) + (1f - wt) * dp(10f), word)
             word.textSize = sp(11f)
             word.letterSpacing = 0.3f
             word.color = withAlpha(p.accent, wt * (1f - out) * 0.9f)
-            canvas.drawText("FEEL THE LOW END", cx, cy + base * 0.5f + dp(84f), word)
+            canvas.drawText("BASS ENGINE FOR soniQ", cx, cy + base * 0.5f + dp(84f), word)
         }
 
         if (t >= T_OUT) {
