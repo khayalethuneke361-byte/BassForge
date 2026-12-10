@@ -416,7 +416,7 @@ class MainActivity : AppCompatActivity(), SessionHub.Listener {
                 inner.addView(label("K. W. Neke", 2, 22f, true))
                 inner.addView(
                     label(
-                        "Version 1.0\n\nBassForge shapes the audio of supported music and video players on this device. " +
+                        "Version 1.1\n\nBassForge shapes the audio of supported music and video players on this device. " +
                             "Everything runs locally: no account, no ads, no internet access, and no audio is recorded or uploaded.",
                         1, 12f
                     ),

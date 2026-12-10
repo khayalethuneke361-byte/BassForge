@@ -11,8 +11,8 @@
     <application
         android:name=".BassApp"
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:icon="@mipmap/ic_bassforge"
+        android:roundIcon="@mipmap/ic_bassforge_round"
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.BassForge">
