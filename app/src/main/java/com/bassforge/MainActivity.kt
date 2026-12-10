@@ -293,7 +293,7 @@ class MainActivity : AppCompatActivity(), SessionHub.Listener {
             permCard = card(col, 2) { inner ->
                 inner.addView(label("Live spectrum needs mic permission", 0, 15f, true))
                 inner.addView(label(
-                    "Android requires it for its audio visualizer. BassForge never records or stores audio. Everything else works without it.",
+                    "Android requires it for its audio visualizer. soniQ lab never records or stores audio. Everything else works without it.",
                     1, 12f
                 ))
                 val allow = NeoButton(this).apply { kind = NeoButton.Kind.PRIMARY; text = "Allow" }
